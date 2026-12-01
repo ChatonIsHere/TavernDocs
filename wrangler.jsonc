@@ -19,7 +19,7 @@
     "vectorize": [{ "binding": "VECTORIZE", "index_name": "taverndocs-semantic" }],
     "durable_objects": { "bindings": [{ "name": "QUOTA", "class_name": "Quota" }] },
     "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Quota"] }],
-    "routes": [{ "pattern": "townshiptale.dev", "custom_domain": true }],
+    "routes": [{ "pattern": "townshiptale.dev", "custom_domain": true }, { "pattern": "docs.townshiptale.dev", "custom_domain": true }],
     "workers_dev": false,
     "observability": { "enabled": false }
 }
