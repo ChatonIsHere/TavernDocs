@@ -17,6 +17,7 @@ They are generated, so don't edit them by hand. The game's own data stays Alta's
 | [Recipes](recipes.md) | 138 smelting, stew, crafting deck, chisel and mould recipes, plus cookables |
 | [Creatures](creatures.md) | 50 prefabs with an AI class, their stats and 61 action sets |
 | [Stats](stats.md) | 22 stat definitions, player defaults and stat effects |
+| [Player names](player-names.md) | What players and the wiki call 10 materials and 144 items, mapped to the internal names (made from the wiki, not the game) |
 
 ## Where the data comes from
 
