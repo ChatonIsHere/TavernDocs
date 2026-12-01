@@ -16,7 +16,7 @@ const config: Config = {
     headTags: [{tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}}],
 
     // Served by Cloudflare (wrangler.jsonc). The old GitHub Pages address redirects here (pages-redirect/).
-    url: 'https://townshiptale.dev',
+    url: 'https://docs.townshiptale.dev',
     baseUrl: '/',
     organizationName: 'ChatonIsHere',
     projectName: 'TavernDocs',
@@ -125,13 +125,14 @@ const config: Config = {
                     items: [
                         {label: 'TavernLauncher', href: 'https://github.com/ModdingTavern/TavernLauncher'},
                         {label: 'TavernLib', href: 'https://github.com/ModdingTavern/TavernLib'},
-                        {label: 'TavernMods', href: 'https://moddingtavern.github.io/TavernMods/'},
+                        {label: 'Mods', href: 'https://mods.townshiptale.dev'},
                         {label: 'a-township-container', href: 'https://github.com/ChatonIsHere/a-township-container'},
                     ],
                 },
                 {
                     title: 'Community',
                     items: [
+                        {label: 'townshiptale.dev', href: 'https://townshiptale.dev'},
                         {label: 'Discord', href: discord},
                         {label: 'Discord bot', to: '/help/discord-bot'},
                         {label: 'Privacy', to: '/help/privacy'},

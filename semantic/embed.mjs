@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {MODEL, chunksFrom, previousVectors, writeVectors} from './lib.mjs';
 
-const LIVE = process.env.SEMANTIC_PREVIOUS ?? 'https://townshiptale.dev/semantic';
+const LIVE = process.env.SEMANTIC_PREVIOUS ?? 'https://docs.townshiptale.dev/semantic';
 const outDir = process.argv[2] ?? 'build';
 const started = Date.now();
 const chunks = chunksFrom(outDir);

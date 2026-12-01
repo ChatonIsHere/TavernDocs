@@ -10,7 +10,7 @@ import {DIMENSIONS, chunksFrom, readVectors} from './lib.mjs';
 
 const INDEX = 'taverndocs-semantic';
 const AI_MODEL = '@cf/baai/bge-small-en-v1.5';
-const LIVE = process.env.SEMANTIC_PREVIOUS ?? 'https://townshiptale.dev/semantic';
+const LIVE = process.env.SEMANTIC_PREVIOUS ?? 'https://docs.townshiptale.dev/semantic';
 const outDir = process.argv[2] ?? 'build';
 const {CLOUDFLARE_API_TOKEN: token, CLOUDFLARE_ACCOUNT_ID: account} = process.env;
 if (!token || !account) throw new Error('CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are needed');
