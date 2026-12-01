@@ -170,6 +170,9 @@ small,
 .navbar {
     border-bottom: 1px solid var(--tavern-border);
     box-shadow: none;
+    /* No padding above and below, so the links sit in the middle of the row, level with the mod site's. */
+    padding-top: 0;
+    padding-bottom: 0;
 }
 
 /* The current page is underlined, not bolder, so picking one doesn't shift its neighbours. */

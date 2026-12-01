@@ -91,12 +91,14 @@ const config: Config = {
                     type: 'dropdown',
                     label: 'Mod',
                     position: 'left',
+                    // Docusaurus lights the dropdown when one of these matches the page, and sidebar links have no path
+                    // of their own to match, so each says which pages are its.
                     items: [
-                        {type: 'docSidebar', sidebarId: 'mod', label: 'Guides'},
-                        {type: 'docSidebar', sidebarId: 'tavernlib', label: 'TavernLib API'},
-                        {type: 'docSidebar', sidebarId: 'game', label: 'Game API'},
-                        {type: 'doc', docId: 'mod/tavernlib-api/types/overview', label: 'TavernLib types'},
-                        {type: 'doc', docId: 'mod/game-api/types/overview', label: 'Game types'},
+                        {type: 'docSidebar', sidebarId: 'mod', label: 'Guides', activeBaseRegex: '^/mod/(?!tavernlib-api/|game-api/)'},
+                        {type: 'docSidebar', sidebarId: 'tavernlib', label: 'TavernLib API', activeBaseRegex: '^/mod/tavernlib-api/(?!types/)'},
+                        {type: 'docSidebar', sidebarId: 'game', label: 'Game API', activeBaseRegex: '^/mod/game-api/(?!types/)'},
+                        {type: 'doc', docId: 'mod/tavernlib-api/types/overview', label: 'TavernLib types', activeBaseRegex: '^/mod/tavernlib-api/types/'},
+                        {type: 'doc', docId: 'mod/game-api/types/overview', label: 'Game types', activeBaseRegex: '^/mod/game-api/types/'},
                     ],
                 },
                 {type: 'docSidebar', sidebarId: 'help', position: 'left', label: 'Help'},
