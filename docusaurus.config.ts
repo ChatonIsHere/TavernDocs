@@ -6,7 +6,6 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-const discord = 'https://discord.gg/jNQUUDAYSj';
 
 const config: Config = {
     title: 'The Modding Tavern',
@@ -66,7 +65,7 @@ const config: Config = {
                 },
                 blog: false,
                 theme: {
-                    customCss: './src/css/custom.css',
+                    customCss: ['./src/css/custom.css', './src/css/chrome.css'],
                 },
             } satisfies Preset.Options,
         ],
@@ -82,9 +81,9 @@ const config: Config = {
             disableSwitch: true,
             respectPrefersColorScheme: false,
         },
+        // The brand, the links to the other Modding Tavern sites, Discord and GitHub are in the shared bar above
+        // this navbar (src/theme/Navbar, src/components/TavernChrome.tsx).
         navbar: {
-            title: 'The Modding Tavern',
-            logo: {alt: '', src: 'img/logo.png', width: 32, height: 32},
             items: [
                 {type: 'docSidebar', sidebarId: 'play', position: 'left', label: 'Play'},
                 {type: 'docSidebar', sidebarId: 'host', position: 'left', label: 'Host'},
@@ -101,47 +100,10 @@ const config: Config = {
                     ],
                 },
                 {type: 'docSidebar', sidebarId: 'help', position: 'left', label: 'Help'},
-                {href: discord, label: 'Discord', position: 'right'},
-                {href: 'https://github.com/ModdingTavern', label: 'GitHub', position: 'right'},
                 {type: 'search', position: 'right'},
             ],
         },
-        footer: {
-            style: 'dark',
-            links: [
-                {
-                    title: 'Docs',
-                    items: [
-                        {label: 'Play', to: '/play/welcome'},
-                        {label: 'Host a server', to: '/host/before-you-host'},
-                        {label: 'Make mods', to: '/mod/welcome'},
-                        {label: 'TavernLib API', to: '/mod/tavernlib-api/overview'},
-                        {label: 'Game API', to: '/mod/game-api/overview'},
-                        {label: 'Help', to: '/help/getting-help'},
-                    ],
-                },
-                {
-                    title: 'Projects',
-                    items: [
-                        {label: 'TavernLauncher', href: 'https://github.com/ModdingTavern/TavernLauncher'},
-                        {label: 'TavernLib', href: 'https://github.com/ModdingTavern/TavernLib'},
-                        {label: 'Mods', href: 'https://mods.townshiptale.dev'},
-                        {label: 'a-township-container', href: 'https://github.com/ChatonIsHere/a-township-container'},
-                    ],
-                },
-                {
-                    title: 'Community',
-                    items: [
-                        {label: 'townshiptale.dev', href: 'https://townshiptale.dev'},
-                        {label: 'Discord', href: discord},
-                        {label: 'Discord bot', to: '/help/discord-bot'},
-                        {label: 'Privacy', to: '/help/privacy'},
-                        {label: 'GitHub', href: 'https://github.com/ModdingTavern'},
-                    ],
-                },
-            ],
-            copyright: 'The Modding Tavern. Not affiliated with Alta. Icon: <a href="https://www.flaticon.com/free-icons/scroll" title="scroll icons">Scroll icons created by Magnific - Flaticon</a>',
-        },
+        // The footer is the one every Modding Tavern site shares (src/theme/Footer).
         prism: {
             theme: prismThemes.vsDark,
             darkTheme: prismThemes.vsDark,

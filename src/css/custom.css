@@ -29,7 +29,7 @@
     --ifm-heading-line-height: 1.25;
     --ifm-code-font-size: 92%;
     --ifm-global-radius: 0.5rem;
-    --ifm-navbar-height: 3.5rem;
+    --ifm-navbar-height: 3rem;
 }
 
 [data-theme='dark'] {
@@ -72,7 +72,7 @@
     --ifm-code-background: var(--tavern-muted);
     --ifm-card-background-color: var(--tavern-card);
 
-    --ifm-navbar-background-color: var(--tavern-card);
+    --ifm-navbar-background-color: var(--tavern-background);
     --ifm-navbar-link-color: var(--tavern-foreground);
     --ifm-navbar-link-hover-color: var(--tavern-primary);
     --ifm-footer-background-color: var(--tavern-card);
@@ -164,6 +164,12 @@ small,
     font-family: var(--ifm-heading-font-family);
     color: var(--tavern-primary);
     font-weight: 700;
+}
+
+/* The docs' own navbar sits under the bar every Modding Tavern site shares (chrome.css), as a second row. */
+.navbar {
+    border-bottom: 1px solid var(--tavern-border);
+    box-shadow: none;
 }
 
 /* The current page is underlined, not bolder, so picking one doesn't shift its neighbours. */
